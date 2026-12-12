@@ -1,5 +1,5 @@
 # Question 6
-# File Name: Q6_arithmetic_operations.py
+ 
 
 # Accept two numbers from the user
 a = int(input("Enter first number: "))
